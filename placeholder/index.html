@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STARCATCHER</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="modal.js"></script>
+</head>
+<body>
+    <main>
+        <section class="main">
+            <img src="/img/title.png" class="title-img">
+            <p class="under-title">A game about... well, exactly what it sounds like</p>
+            <div class="btn-group">
+                <button class="btn" data-open="play">Play</button>
+                <button class="btn" data-open="about">About</button>
+                <button class="btn" data-open="extra">Extra</button>
+            </div>
+        </section>
+    </main>
+    <div class="popup" id="about">
+        <div class="modal-content small">
+            <p class="text-large">Dude</p>
+            <p class="text-normal">the games literally called star catcher</p>
+            <p class="text-normal">what else could you possibly be doing?? fishing???</p>
+            <p class="text-small">dumbass</p>
+            <img src="/img/dumbass.png" class="dumbass-img">
+            <button class="close-btn" data-close>Oh, alright</button>
+        </div>
+    </div>
+    <div class="popup" id="extra">
+        <div class="modal-content big">
+            <p class="text-large">Credits</p>
+            <p class="text-normal">Graphic Design - Kamila (thats me hi)</p>
+            <p class="text-normal">Art - Kamila</p>
+            <p class="text-normal">Sound Effects - NOT kamila i dont know how to make that shit</p>
+            <p class="text-normal">Scripting - Kamila</p>
+            <img src="/img/doodle.png" class="doodle-img">
+            <button class="close-btn" data-close>That's cool</button>
+        </div>
+    </div>
+    <script>
+        document.querySelector('[data-open="play"]').onclick=()=>{
+            window.location.href="game.html"
+        }
+    </script>
+</body>
+</html>

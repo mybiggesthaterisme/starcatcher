@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Fuzzy+Bubbles:wght@400;700&display=swap');
+
+.main {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 99.2vw;
+    height: 98vh;
+    background-image: url(/img/background.png);
+    border:  5px solid white;
+}
+
+body {
+    margin: 0;
+}
+
+.title-img {
+    width: 1100px;
+    height: 200px;
+}
+
+
+.under-title{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 5px;
+    color: white;
+    font-family: "Bubblegum Sans", sans-serif;
+}
+
+.btn-group{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.btn{
+    font-family: "Bubblegum Sans", sans-serif;
+    color: white;
+    width: 245px;
+    border: 5px solid white;
+    padding: 18px;
+    font-size: 50px;
+    background-image: url(/img/background.png);
+    cursor: pointer;
+    transition: 0.1s;
+}
+
+.btn:hover{
+    transform: scale(1.1);
+    transition: all 0.1s linear;
+}
+
+.popup{
+    inset: 0;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+}
+
+.show{
+    display: flex;
+
+}
+
+.modal-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url(/img/background.png);
+    border:  5px solid white;
+    padding: 45px;
+    text-align: center;
+    position: relative;
+}
+
+.small{
+    width:500px;
+}
+
+.big{
+    width:700px;
+}
+
+.text-large{
+    text-align: center;
+    font-size: 50px;
+    margin: 5px;
+    color: white;
+    font-family: "Bubblegum Sans", sans-serif;
+}
+
+.text-normal{
+    text-align: center;
+    font-size: 25px;
+    margin: 5px;
+    color: white;
+    font-family: "Bubblegum Sans", sans-serif;
+}
+
+.text-small{
+    text-align: center;
+    font-size: 10px;
+    margin-top: 2px;
+    color: white;
+    font-family: "Bubblegum Sans", sans-serif;
+}
+
+.close-btn{
+    margin-top: 25px;
+    background-image: url(/img/background.png);
+    border: 2.5px solid white;
+    color: white;
+    padding: 15px;
+    font-size: 25px;
+    font-family: "Bubblegum Sans", sans-serif;
+    cursor: pointer;
+    transition: 0.1s;
+}
+
+.close-btn:hover{
+    transform: scale(1.1);
+    transition: all 0.1s linear;
+}
+
+.dumbass-img{
+    width: 358px;
+    height: 200px;
+    border:  5px solid white;
+}
+
+.doodle-img{
+    width: 250px;
+    height: 250px;
+    margin-top: 25px;
+}
+
+
+/* heres the actual game part lmao */
+
+.game{ 
+    width: 99.2vw;
+    height: 98vh;
+    background-image: url(/img/background.png);
+    border:  5px solid white;
+}
+
+.secondary {
+    width:550px;
+    height: 100px;
+    margin-bottom: 0px;
+    margin-top: 0;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    height: 145px;
+    border: 4.5px solid white;
+}
+
+.title-box{
+    width: 65%;
+    border: 4.5px solid white;
+    background-color: #9d5cff;
+}
+
+.text-click{
+    font-size: 45px;
+    font-family: "Bubblegum Sans", sans-serif;
+    text-align: right;
+    margin-top: 0px;
+    margin-bottom: 25px;
+    margin-right: 15px;
+    position: absolute;
+    top: 95px;
+    right: 595px;
+}
+
+.score{
+    font-size: 55px;
+    font-family: "Bubblegum Sans", sans-serif;
+    width: 35%;
+    padding: 45px;
+    border: 4.5px solid white;
+    background-color: #9d5cff;
+}
+
+.timer-box{
+    text-align: center;
+    width: 115px;
+    font-size: 35px;
+    font-family: "Bubblegum Sans", sans-serif;
+    margin: 0 auto;
+    padding: 10px;
+    border: 7.5px solid white;
+    color: white;
+    background-color: #9d5cff;
+}
+
+.playfield{
+    width: 100%;
+    height: 300px;
+    position: relative;
+}
+
+.star{
+    width: 60px;
+    height: 60px;
+    background-image: url(/img/star.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: absolute;
+    cursor: pointer;
+}
