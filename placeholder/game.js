@@ -1,7 +1,7 @@
 const playfield = document.getElementById("playfield")
 const scoreEl = document.getElementById("score")
 const timerEl = document.getElementById("timer")
-const starSound = new Audio("sound/star_collect.wav")
+const starSound = new Audio("sounds/star_collect.wav")
 starSound.volume = 0.3
 
 let score = 0
@@ -27,10 +27,13 @@ function spawnStar(){
     star.onclick = ()=>{
         starSound.currentTime=0
         starSound.play()
+        star.classList.add("remove")
+        setTimeout(()=>{
+            star.remove()
+            spawnStar()            
+        },300)
         score++
         scoreEl.textContent = score
-        star.remove()
-        spawnStar()
     }
     playfield.appendChild(star)
 }
